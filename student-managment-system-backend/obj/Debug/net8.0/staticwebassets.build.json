@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "U6jvUddn5BdsTDe+/UTHhHZMKlBaVWkV7mMRr35Q/+w=",
+  "Source": "student-managment-system-backend",
+  "BasePath": "_content/student-managment-system-backend",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

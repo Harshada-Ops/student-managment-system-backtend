@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\student-managment-system-backend.props" />
+</Project>
